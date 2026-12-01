@@ -1,0 +1,7 @@
+example/target/
+example/.gradle/
+example/build/
+graphify-out/
+.DS_Store
+*.sbom.json
+/tmp/
