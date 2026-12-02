@@ -11,7 +11,8 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>21</maven.compiler.release>
+        <qa.java.release>21</qa.java.release>
+        <maven.compiler.release>${qa.java.release}</maven.compiler.release>
     </properties>
 
     <dependencies>

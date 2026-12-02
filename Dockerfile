@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: GPL-2.0-only
 # Copyright (C) 2026 Jesus Palencia <sinfallas@gmail.com> (Creado en Tecno Consultores)
 
+ARG JAVA_VERSION=25
+
 FROM --platform=$BUILDPLATFORM debian:trixie-slim AS tools-downloader
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
@@ -56,7 +58,9 @@ RUN mkdir -p /opt/maven /opt/gradle /opt/qa11x-java/checkstyle /tmp/dl \
     && printf '%s  %s\n' "${FINDSECBUGS_SHA256}" "/opt/qa11x-java/spotbugs/plugin/findsecbugs-plugin-${FINDSECBUGS_VERSION}.jar" | sha256sum -c - \
     && rm -rf /tmp/dl
 
-FROM eclipse-temurin:21-jdk-noble
+FROM eclipse-temurin:${JAVA_VERSION}-jdk-noble
+
+ARG JAVA_VERSION=25
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
@@ -97,12 +101,14 @@ RUN printf '#!/usr/bin/env bash\nexec /opt/qa11x-java/pmd/bin/pmd "$@"\n' > /usr
 HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
     CMD java -version >/dev/null 2>&1 && mvn --version >/dev/null && GRADLE_USER_HOME=/tmp/gradle gradle --version >/dev/null || exit 1
 
-ARG BUILD_DATE
+ARG BUILD_DATE=""
 LABEL org.opencontainers.image.authors="Jesus Palencia <sinfallas@gmail.com> (Creado en Tecno Consultores)" \
       org.opencontainers.image.title="sinfallas/base-java" \
-      org.opencontainers.image.description="Hardened non-root Temurin JDK 21 LTS QA-11X v3.0 runner with Maven 3.9, Gradle 9, PMD, Checkstyle, and SpotBugs+FindSecBugs" \
-      org.opencontainers.image.source="https://hub.docker.com/r/sinfallas/base-java" \
+      org.opencontainers.image.description="Hardened non-root Temurin JDK ${JAVA_VERSION} LTS QA-11X v3.0 runner with Maven 3.9, Gradle 9, PMD, Checkstyle, and SpotBugs+FindSecBugs" \
+      org.opencontainers.image.source="https://github.com/tecno-consultores/base-java" \
+      org.opencontainers.image.url="https://hub.docker.com/r/sinfallas/base-java" \
       org.opencontainers.image.licenses="GPL-2.0-only" \
+      org.opencontainers.image.version="${JAVA_VERSION}" \
       org.opencontainers.image.created="${BUILD_DATE}"
 
 USER 10001:10001
