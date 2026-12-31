@@ -4,7 +4,10 @@ All notable changes to `sinfallas/base-java` are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] - 2026-12-18
+## [1.1.0] - 2026-12-31
+
+### Added
+- Added standalone Docker Hub overview (`DOCKERHUB.md`).
 
 ### Changed
 - Bumped `GRADLE_VERSION` `9.9.3` → `9.9.4` with verified official SHA-256 in `Dockerfile`.
