@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-2.0-only
+# SPDX-License-Identifier: MIT
 # Copyright (C) 2026 Jesus Palencia <sinfallas@gmail.com> (Creado en Tecno Consultores)
 
 ARG JAVA_VERSION=25
@@ -107,7 +107,7 @@ LABEL org.opencontainers.image.authors="Jesus Palencia <sinfallas@gmail.com> (Cr
       org.opencontainers.image.description="Hardened non-root Temurin JDK ${JAVA_VERSION} LTS QA-11X v3.0 runner with Maven 3.9, Gradle 9, PMD, Checkstyle, and SpotBugs+FindSecBugs" \
       org.opencontainers.image.source="https://github.com/tecno-consultores/base-java" \
       org.opencontainers.image.url="https://hub.docker.com/r/sinfallas/base-java" \
-      org.opencontainers.image.licenses="GPL-2.0-only" \
+      org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.version="${JAVA_VERSION}" \
       org.opencontainers.image.created="${BUILD_DATE}"
 

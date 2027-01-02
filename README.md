@@ -2,7 +2,7 @@
 
 **Non-Root Ephemeral Java & Spring Boot QA / DevSecOps Docker Image for [`QA-11X`](https://github.com/tecno-consultores/qa-11x) (`Rule Zero` Compliant).**
 
-[![License: GPL v2](https://img.shields.io/badge/License-GPL--2.0--only-blue.svg)](https://github.com/tecno-consultores/base-java/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tecno-consultores/base-java/blob/main/LICENSE)
 [![Docker Pulls](https://img.shields.io/docker/pulls/sinfallas/base-java)](https://hub.docker.com/r/sinfallas/base-java)
 [![Rule Zero: Ephemeral Docker](https://img.shields.io/badge/Rule%20Zero-Non--Root%20%7C%20Offline--Ready-0db7ed)](https://github.com/tecno-consultores/qa-11x)
 [![Multi-Arch](https://img.shields.io/badge/Arch-linux%2Famd64%20%7C%20linux%2Farm64-informational)](https://hub.docker.com/r/sinfallas/base-java)
@@ -205,4 +205,5 @@ docker run --rm --restart=no \
 * **Docker Hub:** [https://hub.docker.com/r/sinfallas/base-java](https://hub.docker.com/r/sinfallas/base-java)
 * **Author:** Jesus Palencia (`<sinfallas@gmail.com>`)
 * **Copyright:** `Copyright (C) 2026 Jesus Palencia <sinfallas@gmail.com> (Creado en Tecno Consultores)`
-* **License:** Distributed under the [GNU General Public License v2.0 only (`GPL-2.0-only`)](https://github.com/tecno-consultores/base-java/blob/main/LICENSE).
+* **License:** Repository definitions, Dockerfiles, scripts, documentation, and `example/` fixtures are distributed under the [MIT License (`MIT`)](https://github.com/tecno-consultores/base-java/blob/main/LICENSE).
+* **Third-Party Image Software Notice:** Preinstalled OS packages and Java tools inside the built OCI image (`Eclipse Temurin JDK` `GPL-2.0-with-classpath-exception`, `Apache Maven`/`Gradle`/`Guava` `Apache-2.0`, `PMD` BSD-style, `Checkstyle`/`SpotBugs` `LGPL-2.1`, `FindSecBugs` `LGPL-3.0`) remain governed by their respective upstream open-source licenses. Executing this container to build, analyze, or test your project does **not** impose copyleft obligations on your own source code or build artifacts.

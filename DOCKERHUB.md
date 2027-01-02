@@ -3,7 +3,7 @@
 [![Docker Pulls](https://img.shields.io/docker/pulls/sinfallas/base-java?style=flat&logo=docker&color=blue)](https://hub.docker.com/r/sinfallas/base-java)
 [![Multi-Arch](https://img.shields.io/badge/Arch-linux%2Famd64%20%7C%20linux%2Farm64-informational)](https://hub.docker.com/r/sinfallas/base-java)
 [![Non-Root](https://img.shields.io/badge/User-10001%3A10001%20non--root-brightgreen)](https://hub.docker.com/r/sinfallas/base-java)
-[![License: GPL-2.0-only](https://img.shields.io/badge/License-GPL--2.0--only-blue.svg)](https://github.com/tecno-consultores/base-java/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/tecno-consultores/base-java/blob/main/LICENSE)
 [![Docs](https://img.shields.io/badge/Docs-EN%20%7C%20ES-0db7ed)](https://docs-11x.tecnoconsultores.net/qa-11x/docker-images/)
 
 A ready-to-use, non-root, multi-architecture **Java (Eclipse Temurin LTS)** container image preloaded with **Apache Maven `3.9`**, **Gradle `9`**, and standalone static analysis CLIs (**Checkstyle**, **PMD**, **SpotBugs + FindSecBugs**) — so you can compile, lint, test, and audit Java / Spring Boot projects without installing JDK, Maven, or Gradle on your host.
@@ -85,4 +85,4 @@ docker run --rm --restart=no --network none --read-only \
 - **Full Standalone Guide, CI/CD & PITest Recipes:** [English](https://docs-11x.tecnoconsultores.net/qa-11x/docker-images/) · [Español](https://docs-11x.tecnoconsultores.net/es/qa-11x/docker-images/)
 - **Docker Troubleshooting (UID/GID, caches & read-only tips):** [docs-11x.tecnoconsultores.net/qa-11x/docker-troubleshooting/](https://docs-11x.tecnoconsultores.net/qa-11x/docker-troubleshooting/)
 - **Source Code, Dockerfile & Local Build Guide:** [github.com/tecno-consultores/base-java](https://github.com/tecno-consultores/base-java)
-- **License:** [GPL-2.0-only](https://github.com/tecno-consultores/base-java/blob/main/LICENSE) — Copyright (C) 2026 Jesus Palencia (Tecno Consultores)
+- **License:** [MIT](https://github.com/tecno-consultores/base-java/blob/main/LICENSE) — Copyright (C) 2026 Jesus Palencia (Tecno Consultores). Bundled OS packages and tools (`Temurin JDK` GPL-2.0-CE, `Maven`/`Gradle`/`Guava` Apache-2.0, `PMD` BSD-style, `Checkstyle`/`SpotBugs` LGPL-2.1, `FindSecBugs` LGPL-3.0) retain their respective upstream licenses; executing the container imposes no copyleft on your source code or outputs.

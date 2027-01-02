@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Made by Sinfallas <sinfallas@gmail.com>
-# Licence: GPL-2.0-only
+# SPDX-License-Identifier: MIT
+# License: MIT
 
 set -euo pipefail
 
